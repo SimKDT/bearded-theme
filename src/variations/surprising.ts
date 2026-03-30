@@ -56,7 +56,7 @@ export const surprisingWatermelon: Theme = {
   }),
 };
 
-const primarySurprisingBlueberryAlt = "#c93e71";
+const primarySurprisingBlueberryAlt = "#d7195f";
 export const surprisingBlueberryAlt: Theme = {
   colors: {
     blue: "#00B3BD",
@@ -66,7 +66,7 @@ export const surprisingBlueberryAlt: Theme = {
     pink: "#ffa1f9",
     purple: "#CC9B52",
     red: "#C13838",
-    salmon: "#4fe831",
+    salmon: "#63ea48",
     turquoize: "#a2eedf",
     yellow: primarySurprisingBlueberryAlt,
   },
