@@ -305,6 +305,11 @@
         "uiTheme": "vs-dark"
       },
       {
+        "label": "Bearded Theme Surprising Blueberry Alt",
+        "path": "./dist/vscode/themes/bearded-theme-surprising-blueberry-alt.json",
+        "uiTheme": "vs-dark"
+      },
+      {
         "label": "Bearded Theme HC Ebony",
         "path": "./dist/vscode/themes/bearded-theme-hc-ebony.json",
         "uiTheme": "hc-black"

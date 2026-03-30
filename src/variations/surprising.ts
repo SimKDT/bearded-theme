@@ -55,3 +55,25 @@ export const surprisingWatermelon: Theme = {
     primaryAlt: "#5f3333",
   }),
 };
+
+const primarySurprisingBlueberryAlt = "#c93e71";
+export const surprisingBlueberryAlt: Theme = {
+  colors: {
+    blue: "#00B3BD",
+    green: "#a9dc76",
+    greenAlt: "#b7d175",
+    orange: "#ffec7f",
+    pink: "#ffa1f9",
+    purple: "#CC9B52",
+    red: "#C13838",
+    salmon: "#4fe831",
+    turquoize: "#a2eedf",
+    yellow: primarySurprisingBlueberryAlt,
+  },
+  levels: surprisingLevels,
+  ui: makeMainColorsDark({
+    base: "#0e1218",
+    primary: primarySurprisingBlueberryAlt,
+    primaryAlt: "#441f30",
+  }),
+};

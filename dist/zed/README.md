@@ -58,6 +58,7 @@ The theme with a long beard.
 - Bearded Theme Surprising Eggplant
 - Bearded Theme Surprising Blueberry
 - Bearded Theme Surprising Watermelon
+- Bearded Theme Surprising Blueberry Alt
 - Bearded Theme HC Ebony
 - Bearded Theme HC Midnight Void
 - Bearded Theme HC Flurry

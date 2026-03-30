@@ -76,6 +76,7 @@ import { stainedBlue, stainedPurple } from "../variations/stained";
 import {
   surprisingBlueberry,
   surprisingEggplant,
+  surprisingBlueberryAlt,
   surprisingWatermelon,
 } from "../variations/surprising";
 import { vividBlack, vividLight, vividPurple } from "../variations/vivid";
@@ -365,6 +366,12 @@ export const themeRegistry: ThemeRegistryEntry[] = [
     options: {},
     slug: "surprising-watermelon",
     theme: surprisingWatermelon,
+  },
+  {
+    name: "Surprising Blueberry Alt",
+    options: {},
+    slug: "surprising-blueberry-alt",
+    theme: surprisingBlueberryAlt,
   },
 
   // High Contrast
