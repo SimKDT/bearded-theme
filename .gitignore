@@ -2,4 +2,3 @@ node_modules
 *.vsix
 *.zip
 .env
-dist/vscode
