@@ -1,7 +1,7 @@
 {
-  "name": "beardedtheme",
-  "displayName": "Bearded Theme",
-  "description": "The theme with a long beard.",
+  "name": "beardedtheme-alt",
+  "displayName": "Bearded Theme Alternative",
+  "description": "The alternative version of the Bearded Theme.",
   "publisher": "BeardedBear",
   "version": "11.0.0",
   "engines": {
